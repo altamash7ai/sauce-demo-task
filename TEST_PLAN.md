@@ -62,7 +62,7 @@ This plan explains how the SauceDemo web store and the reqres.in API will be tes
 
 ## 7. Test design
 
-- **Manual:** 60 test cases written in `SauceDemo_Automation_Test_Cases.xlsx` with ID, title, preconditions, steps, expected result and priority (High / Medium / Low).
+- **Manual:** 61 test cases written in `SauceDemo_Automation_Test_Cases.xlsx` with ID, title, preconditions, steps, expected result and priority (High / Medium / Low).
 - **Automation:** At least 8 test cases automated with Playwright (see `tests/`), using page objects (see `page/`).
 - **API:** 4 requests in the Postman collection `ReqResApiTest.postman_collection.json`.
 
@@ -86,7 +86,7 @@ This plan explains how the SauceDemo web store and the reqres.in API will be tes
 
 ## 10. Exit criteria
 
-- All 60 manual test cases are executed.
+- All 61 manual test cases are executed.
 - All High priority test cases are passed or have a bug filed.
 - At least 3 bugs are reported as GitHub Issues with screenshots.
 - Automated UI tests and API tests run successfully with one command.
