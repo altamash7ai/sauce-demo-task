@@ -77,10 +77,20 @@ npx playwright show-report       # open the HTML report
 
 | File | What it checks |
 |------|----------------|
-| [#1](https://github.com/altamash7ai/sauce-demo-task/issues/1) | [problem_user] All product images show the same dog photo | Medium | Medium |
-| [#2](https://github.com/altamash7ai/sauce-demo-task/issues/2) | [problem_user] Sorting dropdown has no effect | High | High |
-| [#3](https://github.com/altamash7ai/sauce-demo-task/issues/3) | [problem_user] Product details page shows wrong product | High | High |
-| [#4](https://github.com/altamash7ai/sauce-demo-task/issues/4) | [performance_glitch_user] Login is very slow with no loading indicator | Medium | Low |
+| File | What it checks |
+|------|----------------|
+| tests/FILE-NAME.spec.ts | Valid login lands on the Products page |
+| tests/FILE-NAME.spec.ts | locked_out_user sees a "locked out" error |
+| tests/FILE-NAME.spec.ts | Wrong password shows an error |
+| tests/FILE-NAME.spec.ts | Empty username shows "Username is required" |
+| tests/FILE-NAME.spec.ts | Logout returns to the login page |
+| tests/FILE-NAME.spec.ts | Sorting by name (Z to A) works |
+| tests/FILE-NAME.spec.ts | Sorting by price (low to high) works |
+| tests/FILE-NAME.spec.ts | Add item to cart, badge shows 1 |
+| tests/FILE-NAME.spec.ts | Remove item from cart, badge clears |
+| tests/FILE-NAME.spec.ts | Full checkout shows "Thank you for your order!" |
+| tests/FILE-NAME.spec.ts | Checkout with missing first name shows an error |
+| tests/FILE-NAME.spec.ts | Checkout with missing postal code shows an error |
 
 ## Part 4: API tests (reqres.in)
 
