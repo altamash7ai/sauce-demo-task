@@ -6,6 +6,19 @@ on:
   pull_request:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      suite:
+        description: "Which test suite to run"
+        required: true
+        default: all
+        type: choice
+        options:
+          - all
+          - login
+          - cart
+          - checkout
+          - login_pom
+          - inventory
 
 jobs:
   test:
@@ -25,16 +38,23 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Install Playwright browsers
-        run: npx playwright install --with-deps
+      - name: Install Chrome
+        run: npx playwright install --with-deps chrome
 
       - name: Run Playwright tests
-        run: npx playwright test
+        env:
+          SUITE: ${{ inputs.suite || 'all' }}
+        run: |
+          if [ "$SUITE" = "all" ]; then
+            npx playwright test
+          else
+            npx playwright test "tests/${SUITE}.spec.ts"
+          fi
 
       - name: Upload HTML report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: playwright-report
+          name: playwright-report-${{ inputs.suite || 'all' }}
           path: playwright-report/
           retention-days: 14
