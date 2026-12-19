@@ -19,11 +19,22 @@ on:
           - checkout
           - login_pom
           - inventory
+      browser:
+        description: "Which browser to use"
+        required: true
+        default: chrome
+        type: choice
+        options:
+          - chrome
+          - firefox
 
 jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      SUITE: ${{ inputs.suite || 'all' }}
+      BROWSER: ${{ inputs.browser || 'chrome' }}
 
     steps:
       - name: Checkout code
@@ -38,23 +49,21 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Install Chrome
-        run: npx playwright install --with-deps chrome
+      - name: Install browser
+        run: npx playwright install --with-deps "$BROWSER"
 
       - name: Run Playwright tests
-        env:
-          SUITE: ${{ inputs.suite || 'all' }}
         run: |
           if [ "$SUITE" = "all" ]; then
-            npx playwright test
+            npx playwright test --project="$BROWSER"
           else
-            npx playwright test "tests/${SUITE}.spec.ts"
+            npx playwright test "tests/${SUITE}.spec.ts" --project="$BROWSER"
           fi
 
       - name: Upload HTML report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: playwright-report-${{ inputs.suite || 'all' }}
+          name: playwright-report-${{ env.SUITE }}-${{ env.BROWSER }}
           path: playwright-report/
           retention-days: 14
