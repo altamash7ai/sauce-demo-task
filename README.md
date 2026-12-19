@@ -1,6 +1,6 @@
 # SauceDemo & reqres.in QA Project
 
-[![CI](https://github.com/altamash7ai/sauce-demo-task/actions/workflows/ci.yml/badge.svg)](https://github.com/altamash7ai/sauce-demo-task/actions)
+[![CI](https://github.com/altamash7ai/sauce-demo-task/actions/workflows/initial-workflow.yml/badge.svg)](https://github.com/altamash7ai/sauce-demo-task/actions)
 
 A QA assignment covering manual testing, bug reporting, UI automation and API testing.
 
