@@ -1,6 +1,6 @@
 # SauceDemo & reqres.in QA Project
 
-[![CI](https://github.com/altamash7ai/REPO_NAME/actions/workflows/ci.yml/badge.svg)](https://github.com/altamash7ai/REPO_NAME/actions)
+[![CI](https://github.com/altamash7ai/sauce-demo-task/actions/workflows/ci.yml/badge.svg)](https://github.com/altamash7ai/sauce-demo-task/actions)
 
 A QA assignment covering manual testing, bug reporting, UI automation and API testing.
 
@@ -11,7 +11,7 @@ A QA assignment covering manual testing, bug reporting, UI automation and API te
 
 | Part | What | Where |
 |------|------|-------|
-| 1 | Test plan | [`docs/TEST_PLAN.md`](docs/TEST_PLAN.md) |
+| 1 | Test plan | [`docs/`](docs/) |
 | 1 | Test cases (60) | [`docs/SauceDemo_Automation_Test_Cases.xlsx`](docs/SauceDemo_Automation_Test_Cases.xlsx) |
 | 2 | Bug reports | [GitHub Issues](../../issues) and [`docs/bug-reports/`](docs/bug-reports/) |
 | 2 | Kanban board | [Project board](PROJECT_BOARD_LINK) (To Do / In Progress / Done) |
