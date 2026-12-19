@@ -77,14 +77,10 @@ npx playwright show-report       # open the HTML report
 
 | File | What it checks |
 |------|----------------|
-| tests/WRITE-FILE-NAME | Valid login lands on the Products page |
-| tests/WRITE-FILE-NAME | locked_out_user sees a "locked out" error |
-| tests/WRITE-FILE-NAME | Wrong password shows an error |
-| tests/WRITE-FILE-NAME | Sorting works (price and name) |
-| tests/WRITE-FILE-NAME | Add item to cart, badge shows 1 |
-| tests/WRITE-FILE-NAME | Remove item from cart |
-| tests/WRITE-FILE-NAME | Full checkout shows "Thank you for your order!" |
-| tests/WRITE-FILE-NAME | Checkout with a missing field shows an error |
+| [#1](https://github.com/altamash7ai/sauce-demo-task/issues/1) | [problem_user] All product images show the same dog photo | Medium | Medium |
+| [#2](https://github.com/altamash7ai/sauce-demo-task/issues/2) | [problem_user] Sorting dropdown has no effect | High | High |
+| [#3](https://github.com/altamash7ai/sauce-demo-task/issues/3) | [problem_user] Product details page shows wrong product | High | High |
+| [#4](https://github.com/altamash7ai/sauce-demo-task/issues/4) | [performance_glitch_user] Login is very slow with no loading indicator | Medium | Low |
 
 ## Part 4: API tests (reqres.in)
 
