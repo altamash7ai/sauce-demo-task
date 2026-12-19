@@ -75,22 +75,23 @@ npx playwright show-report       # open the HTML report
 
 ### What each test covers
 
-| File | What it checks |
-|------|----------------|
-| File | What it checks |
-|------|----------------|
-| tests/FILE-NAME.spec.ts | Valid login lands on the Products page |
-| tests/FILE-NAME.spec.ts | locked_out_user sees a "locked out" error |
-| tests/FILE-NAME.spec.ts | Wrong password shows an error |
-| tests/FILE-NAME.spec.ts | Empty username shows "Username is required" |
-| tests/FILE-NAME.spec.ts | Logout returns to the login page |
-| tests/FILE-NAME.spec.ts | Sorting by name (Z to A) works |
-| tests/FILE-NAME.spec.ts | Sorting by price (low to high) works |
-| tests/FILE-NAME.spec.ts | Add item to cart, badge shows 1 |
-| tests/FILE-NAME.spec.ts | Remove item from cart, badge clears |
-| tests/FILE-NAME.spec.ts | Full checkout shows "Thank you for your order!" |
-| tests/FILE-NAME.spec.ts | Checkout with missing first name shows an error |
-| tests/FILE-NAME.spec.ts | Checkout with missing postal code shows an error |
+All specs are in the [`tests/`](tests/) folder.
+
+| Area | What it checks | Manual case |
+|------|----------------|-------------|
+| Login | Valid login lands on the Products page | SD-001 |
+| Login | locked_out_user sees a "locked out" error | SD-009 |
+| Login | Wrong password shows an error | SD-005 |
+| Login | Empty username shows "Username is required" | SD-007 |
+| Login | Logout returns to the login page | SD-014 |
+| Inventory | Six products shown with name and price | SD-015, SD-016 |
+| Inventory | Sort by name (Z to A) works | SD-024 |
+| Inventory | Sort by price (low to high) works | SD-025 |
+| Cart | Add item, badge shows 1 | SD-030 |
+| Cart | Remove item, badge clears | SD-033 |
+| Checkout | Missing first name shows an error | SD-043 |
+| Checkout | Missing postal code shows an error | SD-045 |
+| Checkout | Full checkout shows "Thank you for your order!" | SD-054 |
 
 ## Part 4: API tests (reqres.in)
 
