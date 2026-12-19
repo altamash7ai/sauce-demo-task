@@ -55,10 +55,10 @@ Bugs were found with the seeded `problem_user` and `performance_glitch_user` acc
 
 | Issue | Title | Severity | Priority |
 |-------|-------|----------|----------|
-| [#1](https://github.com/altamash7ai/sauce-demo-task/issues/1) | WRITE TITLE | Medium | Medium |
-| [#2](https://github.com/altamash7ai/sauce-demo-task/issues/2) | WRITE TITLE | High | High |
-| [#3](https://github.com/altamash7ai/sauce-demo-task/issues/3) | WRITE TITLE | High | High |
-| [#4](https://github.com/altamash7ai/sauce-demo-task/issues/4) | WRITE TITLE | Medium | Low |
+| [#1](https://github.com/altamash7ai/sauce-demo-task/issues/1) | [problem_user] All product images show the same dog photo | Medium | Medium |
+| [#2](https://github.com/altamash7ai/sauce-demo-task/issues/2) | [problem_user] Sorting dropdown has no effect | High | High |
+| [#3](https://github.com/altamash7ai/sauce-demo-task/issues/3) | [problem_user] Product details page shows wrong product | High | High |
+| [#4](https://github.com/altamash7ai/sauce-demo-task/issues/4) | [performance_glitch_user] Login is very slow with no loading indicator | Medium | Low |
 
 ## Part 3: UI automation (Playwright)
 
