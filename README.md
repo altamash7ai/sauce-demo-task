@@ -77,21 +77,13 @@ npx playwright show-report       # open the HTML report
 
 All specs are in the [`tests/`](tests/) folder.
 
-| Area | What it checks | Manual case |
-|------|----------------|-------------|
-| Login | Valid login lands on the Products page | SD-001 |
-| Login | locked_out_user sees a "locked out" error | SD-009 |
-| Login | Wrong password shows an error | SD-005 |
-| Login | Empty username shows "Username is required" | SD-007 |
-| Login | Logout returns to the login page | SD-014 |
-| Inventory | Six products shown with name and price | SD-015, SD-016 |
-| Inventory | Sort by name (Z to A) works | SD-024 |
-| Inventory | Sort by price (low to high) works | SD-025 |
-| Cart | Add item, badge shows 1 | SD-030 |
-| Cart | Remove item, badge clears | SD-033 |
-| Checkout | Missing first name shows an error | SD-043 |
-| Checkout | Missing postal code shows an error | SD-045 |
-| Checkout | Full checkout shows "Thank you for your order!" | SD-054 |
+| File | What it checks |
+|------|----------------|
+| [tests/login.spec.ts](tests/login.spec.ts) | Valid login, locked-out user, wrong password, empty username, logout |
+| [tests/login_pom.spec.ts](tests/login_pom.spec.ts) | Login using the page object classes in `page/` |
+| [tests/inventory.spec.ts](tests/inventory.spec.ts) | Products shown with name and price, sorting by name and price |
+| [tests/cart.spec.ts](tests/cart.spec.ts) | Add item, cart badge count, remove item |
+| [tests/checkout.spec.ts](tests/checkout.spec.ts) | Missing fields show errors, full checkout shows "Thank you for your order!" |
 
 ## Part 4: API tests (reqres.in)
 
